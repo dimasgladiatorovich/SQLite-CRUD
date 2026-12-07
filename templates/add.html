@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Додати завдання</title>
+</head>
+<body>
+
+    <h1>Додати нове завдання</h1>
+
+    <form method="POST">
+        <label>Назва:</label>
+        <input type="text" name="title" required>
+
+        <br><br>
+
+        <label>Опис:</label>
+        <textarea name="description"></textarea>
+
+        <br><br>
+
+        <label>Статус:</label>
+        <select name="status">
+            <option value="new">Нове</option>
+            <option value="in progress">У процесі</option>
+            <option value="completed">Виконано</option>
+        </select>
+
+        <br><br>
+
+        <label>Пріоритет:</label>
+        <select name="priority">
+            <option value="low">Низький</option>
+            <option value="medium">Середній</option>
+            <option value="high">Високий</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Додати</button>
+    </form>
+
+    <br>
+
+    <a href="{{ url_for('index') }}">Назад</a>
+
+</body>
+</html>
